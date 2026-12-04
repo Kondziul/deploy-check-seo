@@ -1,0 +1,8 @@
+[server]
+# MB na plik. Streamlit Community Cloud ma ograniczoną pamięć RAM (pandas zajmuje kilka razy więcej niż CSV),
+# więc dwa crawle po 1 GB położyłyby aplikację. Lokalnie można podnieść.
+maxUploadSize = 300
+maxMessageSize = 1000
+
+[theme]
+primaryColor = "#2563EB"

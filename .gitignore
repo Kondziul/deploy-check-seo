@@ -1,0 +1,26 @@
+# Crawle Screaming Frog (dane klientów) – nie trafiają do repo
+dane/*
+!dane/WRZUC_TUTAJ_CRAWLE.txt
+PRZED*.csv
+PO*.csv
+*.csv
+
+# Eksporty generowane przez aplikację
+*.xlsx
+*.html
+!templates/*.html
+
+# Środowisko i IDE
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Sekrety Streamlit (na Streamlit Cloud wklejasz je w ustawieniach aplikacji)
+.streamlit/secrets.toml
+
+# System
+.DS_Store
+Thumbs.db

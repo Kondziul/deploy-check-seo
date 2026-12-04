@@ -1,0 +1,2 @@
+Wrzuć tutaj crawle Screaming Frog z nazwami zaczynającymi się od PRZED i PO,
+np. PRZED_lekki.csv i PO_lekki.csv - aplikacja pokaże przycisk ich wczytania.
